@@ -1,0 +1,27 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.boxes {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.box:hover {
+    color: white;
+}
